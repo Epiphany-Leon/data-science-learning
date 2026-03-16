@@ -17,7 +17,7 @@ This repository is a public-facing version of my data science learning process.
    - Taobao user behavior analysis
    - Content community user segmentation
 3. Reflection and next steps
-   - See [docs/learning-roadmap.md](/Users/admin/Documents/GitHub/data-science-learning/docs/learning-roadmap.md)
+   - See [docs/learning-roadmap.md](docs/learning-roadmap.md)
 
 ## Repository Structure
 
@@ -53,15 +53,15 @@ Excluded from version control:
 
 ### SQL Practice
 
-See [foundations/sql-practice/README.md](/Users/admin/Documents/GitHub/data-science-learning/foundations/sql-practice/README.md).
+See [foundations/sql-practice/README.md](foundations/sql-practice/README.md).
 
 ### Taobao User Behavior Analysis
 
-See [projects/taobao-user-behavior-analysis/README.md](/Users/admin/Documents/GitHub/data-science-learning/projects/taobao-user-behavior-analysis/README.md).
+See [projects/taobao-user-behavior-analysis/README.md](projects/taobao-user-behavior-analysis/README.md).
 
 ### Content Community User Segmentation
 
-See [projects/content-community-user-segmentation/README.md](/Users/admin/Documents/GitHub/data-science-learning/projects/content-community-user-segmentation/README.md).
+See [projects/content-community-user-segmentation/README.md](projects/content-community-user-segmentation/README.md).
 
 ## Local-Only Materials
 
